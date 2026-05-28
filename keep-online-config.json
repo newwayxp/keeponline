@@ -1,0 +1,15 @@
+﻿{
+  "KeepAliveIntervalMinSeconds": 5,
+  "KeepAliveIntervalMaxSeconds": 60,
+  "KeepAliveMethod": "Auto",
+  "FinalSendTime": "13:33",
+  "FinalMessageDelayMinSeconds": 10,
+  "FinalMessageDelayMaxSeconds": 20,
+  "TargetWindowName": "output.txt",
+  "TargetWindowMatchMode": "Contains",
+  "ClickOffsetY": 50, 
+  "TargetWindowActivateDelayMs": 500,
+  "FinalMessageTemplates": "保持在线测试",
+  "KeepOnlineDebug": true,
+  "_KeepAliveMethod说明": "Auto=自动(先鼠标后键盘), Mouse=仅鼠标, Keyboard=仅键盘"
+}
