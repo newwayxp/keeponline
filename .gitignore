@@ -1,0 +1,5 @@
+# Sensitive: contains hardcoded PIN
+unlock_pin.ps1
+
+# Local editor / tooling
+.claude/
